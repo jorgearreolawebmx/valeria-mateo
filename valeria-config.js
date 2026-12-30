@@ -119,5 +119,5 @@ window.VALERIA = {
     "telefono": "961 380 5924",
     "web": "https://invitaxalapa.jorge-arreola-fotografia.com/?categoria=bodas#invitaciones"
   },
-  "musica": "assets/cancion.mp3"
+  "musica": "assets/cancion.mp3?v=indie1"
 };
